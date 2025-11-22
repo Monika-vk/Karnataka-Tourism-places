@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karnataka Tourist Places</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Tourist Places in Karnataka</h1>
+    <p>Click a district to explore famous tourist places</p>
+  </header>
+
+  <div class="district-list">
+    <ul>
+      <li onclick="showDistrict('Bagalkote')">Bagalkote</li>
+      <li onclick="showDistrict('Ballari')">Ballari</li>
+      <li onclick="showDistrict('Belagavi')">Belagavi</li>
+      <li onclick="showDistrict('Bengaluru Urban')">Bengaluru Urban</li>
+      <li onclick="showDistrict('Bengaluru Rural')">Bengaluru Rural</li>
+      <li onclick="showDistrict('Bidar')">Bidar</li>
+      <li onclick="showDistrict('Chamarajanagar')">Chamarajanagar</li>
+      <li onclick="showDistrict('Chikkaballapura')">Chikkaballapura</li>
+      <li onclick="showDistrict('Chikkamagaluru')">Chikkamagaluru</li>
+      <li onclick="showDistrict('Chitradurga')">Chitradurga</li>
+      <li onclick="showDistrict('Dakshina Kannada')">Dakshina Kannada</li>
+      <li onclick="showDistrict('Davanagere')">Davanagere</li>
+      <li onclick="showDistrict('Dharwad')">Dharwad</li>
+      <li onclick="showDistrict('Gadag')">Gadag</li>
+      <li onclick="showDistrict('Hassan')">Hassan</li>
+      <li onclick="showDistrict('Haveri')">Haveri</li>
+      <li onclick="showDistrict('Kodagu')">Kodagu</li>
+      <li onclick="showDistrict('Kolar')">Kolar</li>
+      <li onclick="showDistrict('Koppal')">Koppal</li>
+      <li onclick="showDistrict('Mandya')">Mandya</li>
+      <li onclick="showDistrict('Mysuru')">Mysuru</li>
+      <li onclick="showDistrict('Raichur')">Raichur</li>
+      <li onclick="showDistrict('Ramanagara')">Ramanagara</li>
+      <li onclick="showDistrict('Shivamogga')">Shivamogga</li>
+      <li onclick="showDistrict('Tumakuru')">Tumakuru</li>
+      <li onclick="showDistrict('Udupi')">Udupi</li>
+      <li onclick="showDistrict('Uttara Kannada')">Uttara Kannada</li>
+      <li onclick="showDistrict('Vijayapura')">Vijayapura</li>
+      <li onclick="showDistrict('Yadgir')">Yadgir</li>
+      <li onclick="showDistrict('Chitradurga')">Chitradurga</li>
+    </ul>
+  </div>
+
+  <div id="district-details" class="hidden">
+    <button onclick="goBack()" class="back-btn">⬅ Back</button>
+    <h2 id="district-name"></h2>
+    <div id="tourist-places"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
